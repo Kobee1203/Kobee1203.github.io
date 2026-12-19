@@ -8,6 +8,7 @@ const EXTENSION_CONFIG = {
     edge: "https://microsoftedge.microsoft.com/addons/detail/source-code-font-viewer/hkidmldoeanehjofncoejjomlpcbimao",
     firefox: "https://addons.mozilla.org/firefox/addon/source-code-viewer/",
     github: "https://github.com/Kobee1203/source-viewer-web-extension",
+    support: "https://github.com/Kobee1203/Kobee1203.github.io/issues/new?template=source-code-viewer.yml",
     issues: "https://github.com/Kobee1203/source-viewer-web-extension/issues"
   }
 };

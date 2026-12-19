@@ -7,8 +7,6 @@ const EXTENSION_CONFIG = {
     chrome: "https://chromewebstore.google.com/detail/source-code-editor/llgbpbpbklmlpfmgpcldhflheahcdehk",
     edge: "https://microsoftedge.microsoft.com/addons/detail/source-code-editor/eiclejbjcbfpakjnfbicihhaonaaihep",
     firefox: "https://addons.mozilla.org/firefox/addon/source-code-editor/",
-    github: "https://github.com/Kobee1203/source-code-editor-web-extension",
-    issues: "https://github.com/Kobee1203/Kobee1203.github.io/issues/new?template=source-code-editor.yml",
-    changelog: "https://github.com/Kobee1203/source-code-editor-web-extension/blob/main/CHANGELOG.md",
+    issues: "https://github.com/Kobee1203/Kobee1203.github.io/issues/new?template=source-code-editor.yml"
   }
 };
