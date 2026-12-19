@@ -7,12 +7,11 @@
 
   <!-- Primary meta tags -->
   <title>Source Code Editor - A VS Code workbench and Git in your browser | Chrome, Edge &amp; Firefox</title>
-  <meta name="description" content="Free, open-source Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
+  <meta name="description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
   <meta name="keywords"
     content="source code editor, browser IDE, VS Code in the browser, web IDE, Git in the browser, clone repository, merge conflicts, Monaco editor, browser extension, Chrome extension, Edge extension, Firefox add-on, developer tools">
   <meta name="author" content="Nicolas Dos Santos">
-  <!-- Not indexed until the extension is published in the stores: replace with "index, follow, max-image-preview:large" then -->
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0d0f14">
   <link rel="canonical" href="https://kobee1203.github.io/source-code-editor-web-extension/">
 
@@ -20,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Source Code Editor">
   <meta property="og:title" content="Source Code Editor - A VS Code workbench and Git in your browser">
-  <meta property="og:description" content="Free, open-source Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
+  <meta property="og:description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
   <meta property="og:url" content="https://kobee1203.github.io/source-code-editor-web-extension/">
   <meta property="og:image" content="https://kobee1203.github.io/source-code-editor-web-extension/medias/workbench.png">
   <meta property="og:image:alt" content="Source Code Editor: the VS Code workbench with an explorer, tabs and a Markdown file, in a browser tab">
@@ -29,7 +28,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Source Code Editor - A VS Code workbench and Git in your browser">
-  <meta name="twitter:description" content="Free, open-source Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
+  <meta name="twitter:description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
   <meta name="twitter:image" content="https://kobee1203.github.io/source-code-editor-web-extension/medias/workbench.png">
   <meta name="twitter:image:alt" content="Source Code Editor: the VS Code workbench with an explorer, tabs and a Markdown file, in a browser tab">
 
@@ -49,10 +48,15 @@
     "name": "Source Code Editor",
     "operatingSystem": "Chrome, Edge, Firefox",
     "applicationCategory": "DeveloperApplication",
-    "softwareVersion": "0.1.0",
-    "description": "Free, open-source browser extension that opens a full VS Code workbench with Git in a browser tab.",
+    "softwareVersion": "0.3.1",
+    "description": "Free browser extension that opens a full VS Code workbench with Git in a browser tab.",
     "url": "https://kobee1203.github.io/source-code-editor-web-extension/",
     "image": "https://kobee1203.github.io/source-code-editor-web-extension/medias/workbench.png",
+    "downloadUrl": [
+      "https://chromewebstore.google.com/detail/source-code-editor/llgbpbpbklmlpfmgpcldhflheahcdehk",
+      "https://microsoftedge.microsoft.com/addons/detail/source-code-editor/eiclejbjcbfpakjnfbicihhaonaaihep",
+      "https://addons.mozilla.org/firefox/addon/source-code-editor/"
+    ],
     "browserRequirements": "Requires Google Chrome, Microsoft Edge or Mozilla Firefox",
     "isAccessibleForFree": true,
     "offers": {
@@ -65,7 +69,6 @@
       "name": "Nicolas Dos Santos",
       "url": "https://github.com/Kobee1203"
     },
-    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
     "featureList": [
       "VS Code workbench: explorer, search, source control, command palette, settings, themes",
       "Open local folders (Chromium) or import them (Firefox); files are stored in the browser",
@@ -91,9 +94,28 @@
       <a href="#features">Features</a>
       <a href="#how-it-works">How it works</a>
       <a href="./privacy.html">Privacy</a>
-      <a href="#" target="_blank" data-cfg-link="github">GitHub</a>
+      <a href="#" target="_blank" data-cfg-link="issues">Support</a>
     </div>
-    <span class="btn-soon">Coming soon</span>
+    <div class="dropdown">
+      <button class="btn-install">
+        Install free
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="dropdown-content">
+        <a href="#" target="_blank" data-cfg-link="chrome">
+          <img src="../shared/medias/chrome-24.png" alt="Chrome logo" />
+          Add to Chrome
+        </a>
+        <a href="#" target="_blank" data-cfg-link="edge">
+          <img src="../shared/medias/edge-24.png" alt="Edge logo" />
+          Add to Edge
+        </a>
+        <a href="#" target="_blank" data-cfg-link="firefox">
+          <img src="../shared/medias/firefox-24.png" alt="Firefox logo" />
+          Add to Firefox
+        </a>
+      </div>
+    </div>
   </nav>
 
   <!-- HERO -->
@@ -104,7 +126,7 @@
       <div class="hero-text">
         <div class="hero-badge">
           <span class="dot"></span>
-          Browser Extension · v<span data-cfg-text="version"></span> · coming soon
+          Browser Extension · v<span data-cfg-text="version"></span>
         </div>
         <h1>A real code editor<br><span>in a browser tab</span></h1>
         <p class="hero-desc">
@@ -113,13 +135,25 @@
           besides the extension, and nothing leaves your browser.
         </p>
         <div class="hero-actions">
-          <a href="#" target="_blank" class="btn-secondary" data-cfg-link="github">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            View on GitHub
+          <a href="#" target="_blank" class="btn-primary" data-cfg-link="chrome">
+            <img src="../shared/medias/chrome-24.png" width="24" height="24" alt="Google Chrome icon" />
+            Add to Chrome
+          </a>
+          <a href="#" target="_blank" class="btn-primary" data-cfg-link="edge">
+            <img src="../shared/medias/edge-24.png" width="24" height="24" alt="Microsoft Edge icon" />
+            Add to Edge
+          </a>
+          <a href="#" target="_blank" class="btn-primary" data-cfg-link="firefox">
+            <img src="../shared/medias/firefox-24.png" width="24" height="24" alt="Mozilla Firefox icon" />
+            Add to Firefox
+          </a>
+          <a href="#" target="_blank" class="btn-secondary" data-cfg-link="issues">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Get support
           </a>
         </div>
         <div class="hero-meta">
-          <span><span class="dot">●</span> Free &amp; Open Source</span>
+          <span><span class="dot">●</span> No telemetry</span>
           <span><span class="dot">●</span> <span data-cfg-text="license"></span></span>
           <span><span class="dot">●</span> <span data-cfg-text="browsers"></span></span>
         </div>
@@ -304,25 +338,42 @@
 
   <!-- CTA -->
   <div class="cta-section">
-    <p class="section-label" style="margin-bottom:1rem;">// follow the project</p>
-    <h2>Coming soon<br><span>to your browser</span></h2>
-    <p>Free. Open source. No account needed. Everything stays in your browser.</p>
+    <p class="section-label" style="margin-bottom:1rem;">// get started</p>
+    <h2>Open the editor<br><span>in your browser</span></h2>
+    <p>Free. No account needed. Everything stays in your browser.</p>
     <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <a href="#" target="_blank" class="btn-primary" style="font-size:1rem; padding: 0.85rem 2rem;"
+        data-cfg-link="chrome">
+        <img src="../shared/medias/chrome-24.png" width="24" height="24" alt="Google Chrome icon" />
+        Add to Chrome
+      </a>
+      <a href="#" target="_blank" class="btn-primary" style="font-size:1rem; padding: 0.85rem 2rem;"
+        data-cfg-link="edge">
+        <img src="../shared/medias/edge-24.png" width="24" height="24" alt="Microsoft Edge icon" />
+        Add to Edge
+      </a>
+      <a href="#" target="_blank" class="btn-primary" style="font-size:1rem; padding: 0.85rem 2rem;"
+        data-cfg-link="firefox">
+        <img src="../shared/medias/firefox-24.png" width="24" height="24" alt="Mozilla Firefox icon" />
+        Add to Firefox
+      </a>
       <a href="#" target="_blank" class="btn-secondary" style="font-size:1rem; padding: 0.85rem 2rem;"
-        data-cfg-link="github">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-        Source on GitHub
+        data-cfg-link="issues">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        Get support
       </a>
     </div>
   </div>
 
   <!-- FOOTER -->
   <footer>
-    <span class="copyright">© <span data-cfg-text="year"></span> Kobee1203 · <span data-cfg-text="license"></span> License</span>
+    <span class="copyright">© <span data-cfg-text="year"></span> Kobee1203 · <span data-cfg-text="license"></span></span>
     <div class="links">
-      <a href="#" target="_blank" data-cfg-link="github">GitHub</a>
+      <a href="#" target="_blank" data-cfg-link="chrome">Chrome</a>
+      <a href="#" target="_blank" data-cfg-link="edge">Edge</a>
+      <a href="#" target="_blank" data-cfg-link="firefox">Firefox</a>
       <a href="./privacy.html">Privacy</a>
-      <a href="#" target="_blank" data-cfg-link="issues">Contact</a>
+      <a href="#" target="_blank" data-cfg-link="issues">Support</a>
     </div>
   </footer>
 
