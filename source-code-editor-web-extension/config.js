@@ -1,6 +1,6 @@
 const EXTENSION_CONFIG = {
   version: "0.3.1",
-  license: "GPL-3.0",
+  license: "Freeware",
   browsers: "Chrome, Edge & Firefox",
   year: new Date().getFullYear(),
   links: {
