@@ -7,7 +7,7 @@
 
   <!-- Primary meta tags -->
   <title>Source Code Editor - A VS Code workbench and Git in your browser | Chrome, Edge &amp; Firefox</title>
-  <meta name="description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
+  <meta name="description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab or dedicated window: local folders, Git repositories, Open VSX extensions, optional Local Companion, themes and 14 languages. No telemetry.">
   <meta name="keywords"
     content="source code editor, browser IDE, VS Code in the browser, web IDE, Git in the browser, clone repository, merge conflicts, Monaco editor, browser extension, Chrome extension, Edge extension, Firefox add-on, developer tools">
   <meta name="author" content="Nicolas Dos Santos">
@@ -19,18 +19,18 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Source Code Editor">
   <meta property="og:title" content="Source Code Editor - A VS Code workbench and Git in your browser">
-  <meta property="og:description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
+  <meta property="og:description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab or dedicated window: local folders, Git repositories, Open VSX extensions, optional Local Companion, themes and 14 languages. No telemetry.">
   <meta property="og:url" content="https://kobee1203.github.io/source-code-editor-web-extension/">
-  <meta property="og:image" content="https://kobee1203.github.io/source-code-editor-web-extension/medias/workbench.png">
-  <meta property="og:image:alt" content="Source Code Editor: the VS Code workbench with an explorer, tabs and a Markdown file, in a browser tab">
+  <meta property="og:image" content="https://kobee1203.github.io/source-code-editor-web-extension/medias/01-workbench-overview.png">
+  <meta property="og:image:alt" content="Source Code Editor: the VS Code workbench with explorer, tabs, and syntax highlighting in a browser tab">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Source Code Editor - A VS Code workbench and Git in your browser">
-  <meta name="twitter:description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab: your local folders, repositories cloned from GitHub or GitLab, Git (commit, push, pull, merge), themes and 14 languages. Everything stays in your browser.">
-  <meta name="twitter:image" content="https://kobee1203.github.io/source-code-editor-web-extension/medias/workbench.png">
-  <meta name="twitter:image:alt" content="Source Code Editor: the VS Code workbench with an explorer, tabs and a Markdown file, in a browser tab">
+  <meta name="twitter:description" content="Free Chrome, Edge &amp; Firefox extension that opens a full VS Code workbench in a browser tab or dedicated window: local folders, Git repositories, Open VSX extensions, optional Local Companion, themes and 14 languages. No telemetry.">
+  <meta name="twitter:image" content="https://kobee1203.github.io/source-code-editor-web-extension/medias/01-workbench-overview.png">
+  <meta name="twitter:image:alt" content="Source Code Editor: the VS Code workbench with explorer, tabs, and syntax highlighting in a browser tab">
 
   <link rel="icon" type="image/png" href="./favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,10 +48,10 @@
     "name": "Source Code Editor",
     "operatingSystem": "Chrome, Edge, Firefox",
     "applicationCategory": "DeveloperApplication",
-    "softwareVersion": "0.3.1",
-    "description": "Free browser extension that opens a full VS Code workbench with Git in a browser tab.",
+    "softwareVersion": "0.5.0",
+    "description": "Free browser extension that opens a full VS Code workbench with Git, Open VSX extensions, and an optional Local Companion in a browser tab or dedicated window.",
     "url": "https://kobee1203.github.io/source-code-editor-web-extension/",
-    "image": "https://kobee1203.github.io/source-code-editor-web-extension/medias/workbench.png",
+    "image": "https://kobee1203.github.io/source-code-editor-web-extension/medias/01-workbench-overview.png",
     "downloadUrl": [
       "https://chromewebstore.google.com/detail/source-code-editor/llgbpbpbklmlpfmgpcldhflheahcdehk",
       "https://microsoftedge.microsoft.com/addons/detail/source-code-editor/eiclejbjcbfpakjnfbicihhaonaaihep",
@@ -70,13 +70,14 @@
       "url": "https://github.com/Kobee1203"
     },
     "featureList": [
-      "VS Code workbench: explorer, search, source control, command palette, settings, themes",
+      "VS Code workbench: explorer, search, source control, command palette, settings, and themes",
+      "Launch in a browser tab or a dedicated popup window, configurable from the Options page",
       "Open local folders (Chromium) or import them (Firefox); files are stored in the browser",
-      "Clone public and private Git repositories into the browser",
-      "Stage, commit, push, pull and merge, with conflicts resolved in the editor",
-      "Syntax highlighting for 15 languages, Markdown preview with Mermaid diagrams",
-      "14 interface languages",
-      "No telemetry: everything stays in your browser"
+      "Clone public and private Git repositories over HTTPS and resolve merge conflicts in the editor",
+      "Open VSX extensions marketplace with bundled Prettier, ErrorLens, and GitGlasses",
+      "Optional Local Companion for direct local disk access, native Git CLI, integrated terminal, and Node.js extensions",
+      "Syntax highlighting for 15+ languages, live Markdown preview with Mermaid diagrams",
+      "14 interface languages and browser Settings Sync with zero telemetry"
     ]
   }
   </script>
@@ -130,9 +131,9 @@
         </div>
         <h1>A real code editor<br><span>in a browser tab</span></h1>
         <p class="hero-desc">
-          Source Code Editor opens the VS Code workbench from your toolbar: your folders, repositories cloned from
-          GitHub or GitLab, Git with commits, push, pull and merge, themes and 14 languages. Nothing to install
-          besides the extension, and nothing leaves your browser.
+          Source Code Editor opens the VS Code workbench from your toolbar: local folders, repositories cloned from
+          GitHub or GitLab, Open VSX extensions, themes, 14 languages, and an optional Local Companion for native Git,
+          terminal, and Node.js extensions. Zero telemetry.
         </p>
         <div class="hero-actions">
           <a href="#" target="_blank" class="btn-primary" data-cfg-link="chrome">
@@ -168,8 +169,8 @@
             <span class="dot-green"></span>
             <span class="window-title">Source Code Editor</span>
           </div>
-          <img src="./medias/workbench.png" width="1440" height="860"
-            alt="Source Code Editor: the VS Code workbench with an explorer showing a cloned repository, tabs and a Markdown file">
+          <img src="./medias/01-workbench-overview.png" width="1280" height="800"
+            alt="Source Code Editor: the VS Code workbench with explorer, tabs, and syntax highlighting in a browser tab">
         </div>
       </div>
     </div>
@@ -179,32 +180,71 @@
 
   <!-- MEDIA / SCREENSHOTS -->
   <section class="section" id="screenshots">
-    <p class="section-label">// screenshots</p>
+    <p class="section-label">// screenshots &amp; demo</p>
     <h2>See it in <span>action</span></h2>
-    <p class="section-desc">The editor you know, with Git that works without a terminal.</p>
+    <p class="section-desc">Watch the walkthrough or explore the workbench, Git, Markdown &amp; Mermaid, Open VSX extensions, and Local Companion.</p>
+
+    <div class="media-card video-feature">
+      <div class="video-embed">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/jTBOPM0nklk"
+          title="Source Code Editor demo video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div class="media-caption">// Demo walkthrough: workbench, Git, Markdown &amp; Mermaid, Open VSX extensions, and Local Companion</div>
+    </div>
 
     <div class="media-grid">
       <div class="media-card">
         <div class="thumb">
-          <img src="./medias/workbench.png" alt="The workbench with the explorer, the editor tabs and a Markdown file">
+          <img src="./medias/01-workbench-overview.png"
+            alt="The VS Code workbench with explorer, open editor tabs, and syntax highlighting">
         </div>
-        <div class="media-caption">// The workbench: explorer, tabs, command palette, themes and settings</div>
+        <div class="media-caption">// The workbench: explorer, tabs, syntax highlighting, command palette, and themes</div>
       </div>
 
       <div class="media-card">
         <div class="thumb">
-          <img src="./medias/source-control.png"
-            alt="The Source Control view with a changed file and its diff against the last commit">
+          <img src="./medias/02-git-scm.png"
+            alt="The Source Control view showing staged changes and an inline diff">
         </div>
-        <div class="media-caption">// Source Control: changes, diffs, stage, commit, push and pull</div>
+        <div class="media-caption">// Source Control: staged changes, inline diffs, commits, branches, push, and pull</div>
       </div>
 
       <div class="media-card">
         <div class="thumb">
-          <img src="./medias/merge-conflict.png"
-            alt="A file with conflict markers and the actions to accept the current change, the incoming change or both">
+          <img src="./medias/03-markdown-mermaid.png"
+            alt="Live Markdown preview displaying rendered Mermaid diagrams side by side with the editor">
         </div>
-        <div class="media-caption">// Merge conflicts, resolved in the editor with one click</div>
+        <div class="media-caption">// Live Markdown preview with rendered Mermaid diagrams side by side</div>
+      </div>
+
+      <div class="media-card">
+        <div class="thumb">
+          <img src="./medias/04-extensions-gallery.png"
+            alt="Open VSX Extensions marketplace view showing installed and available extensions">
+        </div>
+        <div class="media-caption">// Open VSX Extensions marketplace with bundled Prettier, ErrorLens, and GitGlasses</div>
+      </div>
+
+      <div class="media-card">
+        <div class="thumb">
+          <img src="./medias/05-command-palette-and-storage.png"
+            alt="The unified window menu listing workspace commands, launch mode, and Local Companion actions">
+        </div>
+        <div class="media-caption">// Unified window menu: workspace commands, launch mode, and Local Companion</div>
+      </div>
+
+      <div class="media-card">
+        <div class="thumb">
+          <img src="./medias/06-local-companion.png"
+            alt="The Local Companion setup modal for enabling direct disk access, native Git CLI, terminal, and Node.js extensions">
+        </div>
+        <div class="media-caption">// Optional Local Companion: direct disk access, native Git CLI, terminal, and Node.js extensions</div>
       </div>
     </div>
   </section>
@@ -222,50 +262,50 @@
       <div class="feature-card">
         <div class="feature-icon">🧩</div>
         <h3>The VS Code workbench</h3>
-        <p>Explorer, search, source control, command palette, settings editor, split editors and themes: the same
-          interface, in a tab or in a standalone window.</p>
+        <p>Explorer, search, source control, command palette, settings editor, split editors and themes. Open it in a
+          browser tab or a dedicated popup window, configurable from the Options page.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💻</div>
+        <h3>Optional Local Companion</h3>
+        <p>Connect to the optional native host for direct local disk access, native Git CLI with SSH/GPG/hooks, an
+          integrated PTY terminal, and full Node.js Open VSX extensions.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛍️</div>
+        <h3>Open VSX Extensions</h3>
+        <p>Browse and install themes, icons, grammars, snippets, and tools straight from Open VSX, with Prettier,
+          ErrorLens, and GitGlasses bundled out of the box.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">📁</div>
-        <h3>Your files, kept in the browser</h3>
-        <p>Open a local folder on Chromium, import one on Firefox, or start from sample files. Your work is stored in
-          the browser and is still there after a reload.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">⬇️</div>
-        <h3>Clone a repository</h3>
-        <p>Clone a public or private repository from GitHub, GitLab or any Git server over HTTPS, straight into the
-          browser.</p>
+        <h3>Browser files &amp; local folders</h3>
+        <p>Open a local folder on Chromium via the File System Access API, import one on Firefox, or work in OPFS.
+          Everything persists across reloads.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🌿</div>
         <h3>Git without a terminal</h3>
-        <p>Stage, commit, create and switch branches, push, pull and fetch, with diffs and the status of every file
-          next to its name.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔀</div>
-        <h3>Merge and resolve conflicts</h3>
-        <p>Pull merges what others pushed. Conflicts get their own group, and you accept the current change, the
-          incoming one or both without leaving the editor.</p>
+        <p>Clone repositories over HTTPS, stage, commit, create and switch branches, push, pull and fetch, with inline
+          diffs and one-click merge conflict resolution.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🔑</div>
         <h3>Private repositories</h3>
-        <p>Sign in with an access token. It stays in this browser, is never synchronized, and you can forget it at any
-          time.</p>
+        <p>Sign in with GitHub or use an access token. It stays in this browser's local storage, is never synchronized,
+          and you can forget it at any time.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">📝</div>
-        <h3>Markdown, Mermaid &amp; 15 languages</h3>
-        <p>Syntax highlighting for TypeScript, JavaScript, JSON, HTML, CSS, Python, Rust, Go and more, plus a Markdown
-          preview with Mermaid diagrams.</p>
+        <h3>Markdown, Mermaid &amp; 15+ languages</h3>
+        <p>Syntax highlighting for TypeScript, JavaScript, JSON, HTML, CSS, Python, Rust, Go and more, plus a live
+          Markdown preview with rendered Mermaid diagrams.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🌍</div>
-        <h3>14 languages</h3>
-        <p>The interface speaks English, French, German, Spanish, Italian, Portuguese, Czech, Polish, Russian, Turkish,
-          Japanese, Korean and Chinese (simplified and traditional).</p>
+        <h3>14 languages &amp; Settings Sync</h3>
+        <p>Interface in 14 locales, settings and keybindings synced through your browser's own Settings Sync, and zero
+          telemetry or tracking.</p>
       </div>
     </div>
   </section>

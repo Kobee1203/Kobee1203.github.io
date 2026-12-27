@@ -1,5 +1,5 @@
 const EXTENSION_CONFIG = {
-  version: "0.3.1",
+  version: "0.5.0",
   license: "Freeware",
   browsers: "Chrome, Edge & Firefox",
   year: new Date().getFullYear(),
